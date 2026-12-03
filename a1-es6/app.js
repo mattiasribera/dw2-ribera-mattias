@@ -1,0 +1,38 @@
+// ===== Actividad 01 · JavaScript moderno ES6+ =====
+
+// 1) const / let
+const juego = 'Valorant';
+let totalAgentes = 0;
+
+// 2) Objeto para aplicar destructuring
+const agente = {
+  nombre: 'Jett',
+  rol: 'Duelista',
+  pais: 'Corea del Sur',
+  habilidades: ['Corriente ascendente', 'Viento de cola', 'Nube de humo', 'Tormenta de cuchillas'],
+};
+
+// 3) Destructuring de un objeto
+const { nombre, rol, pais, habilidades } = agente;
+
+// 4) Arrow functions
+const presentar = (nombre, rol) => `${nombre} es un agente de tipo ${rol}.`;
+const contarHabilidades = (lista) => lista.length;
+const enMayusculas = (lista) => lista.map((texto) => texto.toUpperCase());
+
+// 5) Spread para unir dos arrays
+const duelistas = ['Jett', 'Reyna', 'Phoenix'];
+const centinelas = ['Sage', 'Killjoy', 'Cypher'];
+const equipo = [...duelistas, ...centinelas];
+
+totalAgentes = equipo.length;
+
+// 6) Template literals + console.log
+console.log(`=== ${juego} · Actividad 01 ===`);
+console.log(presentar(nombre, rol));
+console.log(`País de origen: ${pais}`);
+console.log(`${nombre} tiene ${contarHabilidades(habilidades)} habilidades:`, habilidades);
+console.log('Duelistas:', duelistas);
+console.log('Centinelas:', centinelas);
+console.log(`Equipo unido con spread (${totalAgentes} agentes):`, equipo);
+console.log('Equipo en mayúsculas:', enMayusculas(equipo));
