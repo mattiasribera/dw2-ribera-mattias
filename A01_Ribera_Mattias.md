@@ -57,4 +57,8 @@ console.log('Equipo en mayúsculas:', enMayusculas(equipo));
 ![captura](https://raw.githubusercontent.com/mattiasribera/dw2-ribera-mattias/main/a1-es6/captura.png)
 
 ## Explicación (3 a 5 líneas)
-<!-- Escríbela con tus propias palabras: qué hace tu código y qué aprendiste. -->
+Mi código usa datos de agentes de Valorant y muestra los resultados en la consola del navegador.
+Aprendí a trabajar con let y const, y a desestructurar un objeto por sus atributos.
+También aprendí a reconocer una colección (objeto) a diferencia de un vector (array), y cómo funcionan las arrow functions, que son la sintaxis moderna para reemplazar la forma típica de escribir funciones.
+Usé la concatenación con backticks (template literals) en lugar de unir textos con +.
+Todavía tengo dudas con el spread, que usé para unir dos arrays en uno solo.
