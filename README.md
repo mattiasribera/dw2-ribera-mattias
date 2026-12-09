@@ -6,5 +6,6 @@ Repositorio personal del módulo con las actividades del curso.
 |---|-----------|---------|
 | 01 | JavaScript moderno ES6+ | [a1-es6](a1-es6/) |
 | 02 | Objetos, arrays y JSON | [a2-datos](a2-datos/) |
+| 03 | DOM, eventos y formularios | [a3-dom](a3-dom/) |
 
-Para ver los resultados, abre el `index.html` de cada carpeta en el navegador y revisa la consola (F12).
+Para ver los resultados, abre el `index.html` de cada carpeta en el navegador. En a1-es6 y a2-datos los resultados se ven en la consola (F12).

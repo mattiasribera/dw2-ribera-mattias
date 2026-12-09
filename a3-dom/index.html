@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A03 · DOM, eventos y formularios</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Catálogo de <span>Armas</span></h1>
+    <p>Actividad 03 · DOM, eventos y formularios</p>
+  </header>
+
+  <main>
+    <!-- Formulario para agregar una nueva arma -->
+    <section class="panel">
+      <h2>Agregar arma</h2>
+      <form id="formulario" novalidate>
+        <label>
+          Nombre
+          <input id="nombre" type="text" placeholder="Ej: Ghost" />
+          <small class="error" id="error-nombre"></small>
+        </label>
+        <label>
+          Tipo
+          <input id="tipo" type="text" placeholder="Ej: Pistola" />
+          <small class="error" id="error-tipo"></small>
+        </label>
+        <label>
+          Precio
+          <input id="precio" type="number" min="0" placeholder="Ej: 500" />
+          <small class="error" id="error-precio"></small>
+        </label>
+        <label>
+          Cargador
+          <input id="cargador" type="number" min="1" placeholder="Ej: 15" />
+          <small class="error" id="error-cargador"></small>
+        </label>
+        <button type="submit">Agregar</button>
+      </form>
+      <p id="mensaje" class="mensaje"></p>
+    </section>
+
+    <!-- Buscador y tarjetas -->
+    <section>
+      <input id="buscador" type="search" placeholder="Buscar por nombre o tipo…" />
+      <p id="contador" class="contador"></p>
+      <div id="tarjetas" class="tarjetas"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
