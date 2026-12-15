@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A04 · Consumo de API con Axios</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Axios desde CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Directorio de <span>Usuarios</span></h1>
+    <p>Actividad 04 · Consumo de API con Axios</p>
+  </header>
+
+  <main>
+    <div class="acciones">
+      <button id="btn-cargar" type="button">Recargar usuarios</button>
+      <button id="btn-error" type="button" class="secundario">Probar error</button>
+    </div>
+
+    <!-- Estado de la petición: "Cargando..." o mensaje de error -->
+    <p id="estado" class="estado"></p>
+
+    <!-- Aquí se dibujan las tarjetas de los usuarios -->
+    <div id="usuarios" class="tarjetas"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
